@@ -37,4 +37,4 @@
 <img width="1022" height="696" alt="image" src="https://github.com/user-attachments/assets/9d5325b5-0c62-48c0-b80e-14fac53316e6" />
 
 ## Статус
-Учебный проект.
+Выполнен.
